@@ -29,6 +29,7 @@ You can find a detailed list of applications available for Subsonic on the [Subs
 | Soundwaves  | [AppStore](https://itunes.apple.com/app/soundwaves/id736139596?mt=8) | ✔  | Made by Simone Tellini.
 | play:Sub  | [AppStore](https://itunes.apple.com/us/app/play-sub-subsonic-music-streamer/id955329386?mt=8) | ✕  |Made by Michael Hansen.
 | airsonic Player | [Google Play](https://play.google.com/store/apps/details?id=net.volcanomobile.airsonicplayer) | ✔ | client for Subsonic API compatible servers
+| Platterhead | [App Store](https://apps.apple.com/us/app/platterhead/id6787837058) | ✔ | Free, open-source iOS, iPadOS, watchOS and CarPlay client for Subsonic-compatible servers.
 
 #### Other Applications
 
